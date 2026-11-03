@@ -43,6 +43,12 @@ texto em itálico_
 ## Ligacões 
 
 Para criar um link é preciso indicar o texto que vai aparecer e o link da ligaçao
-[Ualg](www.ualg.pt)
+[Ualg](https://www.ualg.pt)
 
 [Ualg]: https://google.com
+
+## Imagens
+
+Imagens são feitas com...
+
+![markdown](https://seekicon.com/free-icon-download/markdown_4.png)
