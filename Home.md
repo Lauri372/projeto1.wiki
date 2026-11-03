@@ -3,9 +3,7 @@
 [Voltar à página Extra](extra)
 
 
-[Ualg]() | [Bloco de código]() | [Imagens]()
-[Ualg]() | [Bloco de código]() | [Imagens]()
-
+[Lista](#listas) | [Bloco de código](#bloco-de-código) | [Imagens](#imagens)
 
 ## Parágrafos
 
