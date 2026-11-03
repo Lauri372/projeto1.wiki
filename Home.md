@@ -1,1 +1,48 @@
 # A sintaxe básica do Markdown
+
+## Parágrafos
+
+A cima está um cabeçalho de nível 2.
+
+
+Para Criar um parágrafo é uma linha me branco
+
+## Listas
+
+Existem listas ordenadas e listas não ordenadas
+
+## Listas Ordenadas
+
+0. batatas
+2. cebolas
+    1. fui
+    2. ontem
+3. ola
+4. sal
+
+### Listas não ordenadas
+
+
+* Matemática Aplicada
+* Estatística
+* Base de dados
+
++ STI
+  + nivel1
+  + nivel2
++ LESTI
++ LEEC
+
+- ISE
+- ESEC
+
+## Marcação "em Linha"
+
+texto em itálico_
+
+## Ligacões 
+
+Para criar um link é preciso indicar o texto que vai aparecer e o link da ligaçao
+[Ualg](www.ualg.pt)
+
+[Ualg]: https://google.com
