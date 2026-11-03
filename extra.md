@@ -1,5 +1,7 @@
 # A sintaxe não-standart
 
+[Voltar à página Principal](home)
+
 ## Tabelas
 
 | números | Nome | Morada
@@ -20,4 +22,4 @@ Para escrever emojis inica-se o nome do emojis entre dois sinais de :, por exemp
 
 > [!NOTE]
 > isto é uma nota
-> devemos escrever |!"2334««11«««
+> devemos escrever |!"2334««11

@@ -1,5 +1,12 @@
 # A sintaxe básica do Markdown
 
+[Voltar à página Extra](extra)
+
+
+[Ualg]() | [Bloco de código]() | [Imagens]()
+[Ualg]() | [Bloco de código]() | [Imagens]()
+
+
 ## Parágrafos
 
 A cima está um cabeçalho de nível 2.
