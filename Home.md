@@ -52,3 +52,19 @@ Para criar um link é preciso indicar o texto que vai aparecer e o link da liga�
 Imagens são feitas com...
 
 ![markdown](https://seekicon.com/free-icon-download/markdown_4.png)
+
+## Bloco de código
+
+``` c#
+def soma(lista):
+    s = sum(lista)
+    return x
+```
+
+## Citações
+
+> The Markdown Guide is a free
+
+> Open-Source reference guide
+
+> how to use
